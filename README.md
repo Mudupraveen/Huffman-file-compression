@@ -129,4 +129,4 @@ Use the provided sample text files (`sample_text.txt` and `sample_text_1.txt`) t
 - The web interface is fully responsive and works on mobile devices
 
 ## OUTPUT
-![Alt text](https://drive.google.com/file/d/1wyCncuz9t_vTACZB_OuIuLnnvtOqMnmP/view?usp=sharing)
+![Demo Image](https://drive.google.com/uc?export=view&id=1wyCncuz9t_vTACZB_OuIuLnnvtOqMnmP)
