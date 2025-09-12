@@ -128,5 +128,4 @@ Use the provided sample text files (`sample_text.txt` and `sample_text_1.txt`) t
 - Compressed files are stored in JSON format for readability
 - The web interface is fully responsive and works on mobile devices
 
-## OUTPUT
-![Demo Image](https://drive.google.com/uc?export=view&id=1wyCncuz9t_vTACZB_OuIuLnnvtOqMnmP)
+
